@@ -1,0 +1,16 @@
+D:\TPA\netunoeSereias2\netunoeSereias2\obj\Debug\netunoeSereias2.csprojResolveAssemblyReference.cache
+D:\TPA\netunoeSereias2\netunoeSereias2\obj\Debug\netunoeSereias2.MainForm.resources
+D:\TPA\netunoeSereias2\netunoeSereias2\obj\Debug\netunoeSereias2.csproj.GenerateResource.Cache
+D:\TPA\netunoeSereias2\netunoeSereias2\bin\Debug\netunoeSereias2.exe.config
+D:\TPA\netunoeSereias2\netunoeSereias2\bin\Debug\netunoeSereias2.exe
+D:\TPA\netunoeSereias2\netunoeSereias2\bin\Debug\netunoeSereias2.pdb
+D:\TPA\netunoeSereias2\netunoeSereias2\obj\Debug\netunoeSereias2.exe
+D:\TPA\netunoeSereias2\netunoeSereias2\obj\Debug\netunoeSereias2.pdb
+E:\TPA\netunoeSereias2\netunoeSereias2\bin\Debug\netunoeSereias2.exe.config
+E:\TPA\netunoeSereias2\netunoeSereias2\bin\Debug\netunoeSereias2.exe
+E:\TPA\netunoeSereias2\netunoeSereias2\bin\Debug\netunoeSereias2.pdb
+E:\TPA\netunoeSereias2\netunoeSereias2\obj\Debug\netunoeSereias2.csprojResolveAssemblyReference.cache
+E:\TPA\netunoeSereias2\netunoeSereias2\obj\Debug\netunoeSereias2.MainForm.resources
+E:\TPA\netunoeSereias2\netunoeSereias2\obj\Debug\netunoeSereias2.csproj.GenerateResource.Cache
+E:\TPA\netunoeSereias2\netunoeSereias2\obj\Debug\netunoeSereias2.exe
+E:\TPA\netunoeSereias2\netunoeSereias2\obj\Debug\netunoeSereias2.pdb
